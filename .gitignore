@@ -1,0 +1,12 @@
+/demo*
+obj
+*.o
+*.do
+*.a
+*.dSYM
+*.svg
+*.obj
+*.pdb
+.DS_Store
+imgui.ini
+example_glfw_opengl2
